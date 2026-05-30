@@ -1,0 +1,4 @@
+2026-05-30 10:59:59,935 [WARNING] resilience_simulation 尚未在本轮完全实现，已保留模块接口与失败日志。
+2026-05-30 11:14:25,913 [INFO] Resilience simulation completed
+2026-05-30 11:21:21,424 [INFO] Resilience simulation completed
+2026-05-30 11:26:04,769 [INFO] Resilience simulation completed

@@ -1,0 +1,4 @@
+2026-05-30 10:59:59,944 [WARNING] counterfactual_policy 尚未在本轮完全实现，已保留模块接口与失败日志。
+2026-05-30 11:14:26,167 [INFO] Counterfactual and policy simulation completed
+2026-05-30 11:21:52,308 [INFO] Counterfactual and policy simulation completed
+2026-05-30 11:26:04,873 [INFO] Counterfactual and policy simulation completed

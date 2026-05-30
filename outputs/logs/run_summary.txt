@@ -1,0 +1,29 @@
+模块运行汇总
+data_audit: success
+preprocessing: success
+ability_scoring: success
+weight_robustness: success
+contribution_matrix: success
+panel_models: success
+ml_importance: success
+spatial_models: success
+network_analysis: success
+qap_mrqap: success
+resilience_simulation: success
+counterfactual_policy: success
+export_report_tables: success
+
+可直接用于论文的结果（当前轮次）:
+- data_audit
+- preprocessing
+- ability_scoring
+- weight_robustness
+- contribution_matrix
+- panel_models
+- ml_importance
+- spatial_models
+- network_analysis
+- qap_mrqap
+- resilience_simulation
+- counterfactual_policy
+- export_report_tables

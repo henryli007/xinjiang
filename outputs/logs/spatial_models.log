@@ -1,0 +1,7 @@
+2026-05-30 10:59:59,899 [WARNING] spatial_models 尚未在本轮完全实现，已保留模块接口与失败日志。
+2026-05-30 11:14:04,293 [WARNING] SLM/SEM/SDM not run: missing libpysal/esda/spreg packages
+2026-05-30 11:14:04,293 [INFO] Spatial descriptive analysis completed
+2026-05-30 11:21:00,201 [WARNING] SLM/SEM/SDM not run: missing libpysal/esda/spreg packages
+2026-05-30 11:21:00,201 [INFO] Spatial descriptive analysis completed
+2026-05-30 11:25:58,472 [WARNING] SLM/SEM/SDM not run: missing libpysal/esda/spreg packages
+2026-05-30 11:25:58,472 [INFO] Spatial descriptive analysis completed

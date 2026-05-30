@@ -1,0 +1,10 @@
+synergy 2012: tested 6 drivers
+synergy 2016: tested 6 drivers
+synergy 2020: tested 6 drivers
+synergy 2023: tested 6 drivers
+synergy long_run_avg: tested 6 drivers
+complement 2012: tested 6 drivers
+complement 2016: tested 6 drivers
+complement 2020: tested 6 drivers
+complement 2023: tested 6 drivers
+complement long_run_avg: tested 6 drivers

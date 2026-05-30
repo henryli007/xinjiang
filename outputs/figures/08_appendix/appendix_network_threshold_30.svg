@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="432.9pt" height="335.345625pt" viewBox="0 0 432.9 335.345625" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-30T11:46:56.547220</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 335.345625 
+L 432.9 335.345625 
+L 432.9 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="LineCollection_1">
+    <path d="M 291.670544 49.685625 
+L 338.760295 145.583634 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 291.670544 49.685625 
+L 319.612039 92.355591 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 291.670544 49.685625 
+L 227.220129 64.169714 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 291.670544 49.685625 
+L 303.040268 182.362054 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 291.670544 49.685625 
+L 246.419021 157.458345 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 291.670544 49.685625 
+L 272.93837 114.399916 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 338.760295 145.583634 
+L 389.383884 175.666505 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 338.760295 145.583634 
+L 319.612039 92.355591 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 338.760295 145.583634 
+L 303.040268 182.362054 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 338.760295 145.583634 
+L 246.419021 157.458345 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 338.760295 145.583634 
+L 272.93837 114.399916 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 319.612039 92.355591 
+L 389.383884 175.666505 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 319.612039 92.355591 
+L 227.220129 64.169714 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 319.612039 92.355591 
+L 303.040268 182.362054 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 319.612039 92.355591 
+L 246.419021 157.458345 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 319.612039 92.355591 
+L 272.93837 114.399916 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 227.220129 64.169714 
+L 146.108827 102.623116 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 227.220129 64.169714 
+L 208.132254 181.856184 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 227.220129 64.169714 
+L 246.419021 157.458345 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 227.220129 64.169714 
+L 272.93837 114.399916 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 303.040268 182.362054 
+L 389.383884 175.666505 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 303.040268 182.362054 
+L 208.132254 181.856184 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 303.040268 182.362054 
+L 246.419021 157.458345 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 303.040268 182.362054 
+L 272.93837 114.399916 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 246.419021 157.458345 
+L 192.14203 301.685625 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 246.419021 157.458345 
+L 146.108827 102.623116 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 246.419021 157.458345 
+L 208.132254 181.856184 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 246.419021 157.458345 
+L 272.93837 114.399916 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 272.93837 114.399916 
+L 208.132254 181.856184 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 43.516116 63.711062 
+L 146.108827 102.623116 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 146.108827 102.623116 
+L 208.132254 181.856184 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+    <path d="M 192.14203 301.685625 
+L 208.132254 181.856184 
+" clip-path="url(#p516bd46121)" style="fill: none; stroke: #bdbdbd"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mf7c066f8e7" d="M 0 7.905694 
+C 2.096615 7.905694 4.10764 7.0727 5.59017 5.59017 
+C 7.0727 4.10764 7.905694 2.096615 7.905694 0 
+C 7.905694 -2.096615 7.0727 -4.10764 5.59017 -5.59017 
+C 4.10764 -7.0727 2.096615 -7.905694 0 -7.905694 
+C -2.096615 -7.905694 -4.10764 -7.0727 -5.59017 -5.59017 
+C -7.0727 -4.10764 -7.905694 -2.096615 -7.905694 0 
+C -7.905694 2.096615 -7.0727 4.10764 -5.59017 5.59017 
+C -4.10764 7.0727 -2.096615 7.905694 0 7.905694 
+z
+" style="stroke: #34495e"/>
+    </defs>
+    <g clip-path="url(#p516bd46121)">
+     <use xlink:href="#mf7c066f8e7" x="291.670544" y="49.685625" style="fill: #34495e; stroke: #34495e"/>
+     <use xlink:href="#mf7c066f8e7" x="338.760295" y="145.583634" style="fill: #34495e; stroke: #34495e"/>
+     <use xlink:href="#mf7c066f8e7" x="319.612039" y="92.355591" style="fill: #34495e; stroke: #34495e"/>
+     <use xlink:href="#mf7c066f8e7" x="227.220129" y="64.169714" style="fill: #34495e; stroke: #34495e"/>
+     <use xlink:href="#mf7c066f8e7" x="303.040268" y="182.362054" style="fill: #34495e; stroke: #34495e"/>
+     <use xlink:href="#mf7c066f8e7" x="246.419021" y="157.458345" style="fill: #34495e; stroke: #34495e"/>
+     <use xlink:href="#mf7c066f8e7" x="272.93837" y="114.399916" style="fill: #34495e; stroke: #34495e"/>
+     <use xlink:href="#mf7c066f8e7" x="389.383884" y="175.666505" style="fill: #34495e; stroke: #34495e"/>
+     <use xlink:href="#mf7c066f8e7" x="43.516116" y="63.711062" style="fill: #34495e; stroke: #34495e"/>
+     <use xlink:href="#mf7c066f8e7" x="146.108827" y="102.623116" style="fill: #34495e; stroke: #34495e"/>
+     <use xlink:href="#mf7c066f8e7" x="192.14203" y="301.685625" style="fill: #34495e; stroke: #34495e"/>
+     <use xlink:href="#mf7c066f8e7" x="208.132254" y="181.856184" style="fill: #34495e; stroke: #34495e"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="291.670544" y="51.88875" transform="rotate(-0 291.670544 51.88875)">乌鲁木齐市</text>
+    </g>
+   </g>
+   <g id="text_2">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="338.760295" y="147.786759" transform="rotate(-0 338.760295 147.786759)">吐鲁番市</text>
+    </g>
+   </g>
+   <g id="text_3">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="319.612039" y="94.558716" transform="rotate(-0 319.612039 94.558716)">哈密市</text>
+    </g>
+   </g>
+   <g id="text_4">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="227.220129" y="66.372839" transform="rotate(-0 227.220129 66.372839)">塔城地区</text>
+    </g>
+   </g>
+   <g id="text_5">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="303.040268" y="184.565179" transform="rotate(-0 303.040268 184.565179)">巴音郭楞蒙古自治州</text>
+    </g>
+   </g>
+   <g id="text_6">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="246.419021" y="159.66147" transform="rotate(-0 246.419021 159.66147)">阿克苏地区</text>
+    </g>
+   </g>
+   <g id="text_7">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="272.93837" y="116.603041" transform="rotate(-0 272.93837 116.603041)">阿勒泰地区</text>
+    </g>
+   </g>
+   <g id="text_8">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="389.383884" y="177.86963" transform="rotate(-0 389.383884 177.86963)">克拉玛依市</text>
+    </g>
+   </g>
+   <g id="text_9">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="43.516116" y="65.914187" transform="rotate(-0 43.516116 65.914187)">博尔塔拉蒙古自治州</text>
+    </g>
+   </g>
+   <g id="text_10">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="146.108827" y="104.826241" transform="rotate(-0 146.108827 104.826241)">喀什地区</text>
+    </g>
+   </g>
+   <g id="text_11">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="192.14203" y="303.88875" transform="rotate(-0 192.14203 303.88875)">和田地区</text>
+    </g>
+   </g>
+   <g id="text_12">
+    <g clip-path="url(#p516bd46121)">
+     <text style="font-size: 8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle" x="208.132254" y="184.059309" transform="rotate(-0 208.132254 184.059309)">石河子市</text>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="7.2" y="17.225625" transform="rotate(-0 7.2 17.225625)">Top 30% 阈值网络</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p516bd46121">
+   <rect x="7.2" y="23.225625" width="418.5" height="304.92"/>
+  </clipPath>
+ </defs>
+</svg>

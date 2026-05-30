@@ -1,0 +1,42 @@
+﻿[
+    {
+        "Name":  "adjacency_enhanced_matrix_15x15.csv",
+        "size_bytes":  2110
+    },
+    {
+        "Name":  "adjacency_matrix_15x15.csv",
+        "size_bytes":  1482
+    },
+    {
+        "Name":  "commerce_service.xlsx",
+        "size_bytes":  41514
+    },
+    {
+        "Name":  "frontier_gateway.xlsx",
+        "size_bytes":  22066
+    },
+    {
+        "Name":  "gdp_population_cpi.xlsx",
+        "size_bytes":  29063
+    },
+    {
+        "Name":  "policy_platform.xlsx",
+        "size_bytes":  18025
+    },
+    {
+        "Name":  "processing_conversion.xlsx",
+        "size_bytes":  72320
+    },
+    {
+        "Name":  "resource_energy.xlsx",
+        "size_bytes":  68053
+    },
+    {
+        "Name":  "trade_support_source.xlsx",
+        "size_bytes":  29424
+    },
+    {
+        "Name":  "transport_hub.xlsx",
+        "size_bytes":  26646
+    }
+]

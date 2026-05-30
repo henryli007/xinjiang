@@ -1,0 +1,15 @@
+2026-05-30 10:59:59,892 [WARNING] ml_importance 尚未在本轮完全实现，已保留模块接口与失败日志。
+2026-05-30 11:14:03,772 [WARNING] xgboost unavailable
+2026-05-30 11:14:03,774 [WARNING] lightgbm unavailable
+2026-05-30 11:14:03,774 [WARNING] shap unavailable
+2026-05-30 11:21:00,202 [WARNING] xgboost unavailable
+2026-05-30 11:21:00,203 [WARNING] lightgbm unavailable
+2026-05-30 11:21:00,204 [WARNING] shap unavailable
+2026-05-30 11:21:21,614 [WARNING] xgboost unavailable
+2026-05-30 11:21:21,617 [WARNING] lightgbm unavailable
+2026-05-30 11:21:21,618 [WARNING] shap unavailable
+2026-05-30 11:21:40,687 [INFO] ML importance completed
+2026-05-30 11:25:39,902 [WARNING] xgboost unavailable
+2026-05-30 11:25:39,902 [WARNING] lightgbm unavailable
+2026-05-30 11:25:39,902 [WARNING] shap unavailable
+2026-05-30 11:25:58,324 [INFO] ML importance completed

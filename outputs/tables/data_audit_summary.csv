@@ -1,0 +1,7 @@
+﻿dataset_key,dataset_label,rows,expected_rows,region_count,expected_region_count,year_count,expected_year_count,is_complete_panel
+gateway,前沿门户接口能力,300,300,15,15,20,20,True
+transport,区域交通集散能力,300,300,15,15,20,20,True
+commerce,商贸组织服务能力,300,300,15,15,20,20,True
+processing,产品加工转化能力,300,300,15,15,20,20,True
+resource,资源能源供给能力,300,300,15,15,20,20,True
+policy,政策平台赋能能力,300,300,15,15,20,20,True

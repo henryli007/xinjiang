@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="634.861261pt" height="370.622544pt" viewBox="0 0 634.861261 370.622544" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-30T11:46:34.277829</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 370.622544 
+L 634.861261 370.622544 
+L 634.861261 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 135.001563 330.4152 
+L 626.041563 330.4152 
+L 626.041563 36.5832 
+L 135.001563 36.5832 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 135.001563 317.0592 
+L 324.590389 317.0592 
+L 324.590389 295.253486 
+L 135.001563 295.253486 
+z
+" clip-path="url(#pc63a9eed88)" style="fill: #2e8b57; opacity: 0.9"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 135.001563 289.802057 
+L 328.930157 289.802057 
+L 328.930157 267.996343 
+L 135.001563 267.996343 
+z
+" clip-path="url(#pc63a9eed88)" style="fill: #7d3c98; opacity: 0.9"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 135.001563 262.544914 
+L 344.291925 262.544914 
+L 344.291925 240.7392 
+L 135.001563 240.7392 
+z
+" clip-path="url(#pc63a9eed88)" style="fill: #8e6b3a; opacity: 0.9"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 135.001563 235.287771 
+L 352.005429 235.287771 
+L 352.005429 213.482057 
+L 135.001563 213.482057 
+z
+" clip-path="url(#pc63a9eed88)" style="fill: #7d3c98; opacity: 0.9"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 135.001563 208.030629 
+L 371.145262 208.030629 
+L 371.145262 186.224914 
+L 135.001563 186.224914 
+z
+" clip-path="url(#pc63a9eed88)" style="fill: #7d3c98; opacity: 0.9"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 135.001563 180.773486 
+L 394.292914 180.773486 
+L 394.292914 158.967771 
+L 135.001563 158.967771 
+z
+" clip-path="url(#pc63a9eed88)" style="fill: #e67e22; opacity: 0.9"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 135.001563 153.516343 
+L 457.097842 153.516343 
+L 457.097842 131.710629 
+L 135.001563 131.710629 
+z
+" clip-path="url(#pc63a9eed88)" style="fill: #2878b5; opacity: 0.9"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 135.001563 126.2592 
+L 466.517944 126.2592 
+L 466.517944 104.453486 
+L 135.001563 104.453486 
+z
+" clip-path="url(#pc63a9eed88)" style="fill: #2878b5; opacity: 0.9"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 135.001563 99.002057 
+L 500.486527 99.002057 
+L 500.486527 77.196343 
+L 135.001563 77.196343 
+z
+" clip-path="url(#pc63a9eed88)" style="fill: #8e6b3a; opacity: 0.9"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 135.001563 71.744914 
+L 602.658705 71.744914 
+L 602.658705 49.9392 
+L 135.001563 49.9392 
+z
+" clip-path="url(#pc63a9eed88)" style="fill: #c0392b; opacity: 0.9"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 135.001563 330.4152 
+L 135.001563 36.5832 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="mb005c0ee93" d="M 0 0 
+L 0 3.5 
+" style="stroke: #333333; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb005c0ee93" x="135.001563" y="330.4152" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #333333" x="135.001563" y="345.40895" transform="rotate(-0 135.001563 345.40895)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 232.119908 330.4152 
+L 232.119908 36.5832 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mb005c0ee93" x="232.119908" y="330.4152" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #333333" x="232.119908" y="345.40895" transform="rotate(-0 232.119908 345.40895)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 329.238254 330.4152 
+L 329.238254 36.5832 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mb005c0ee93" x="329.238254" y="330.4152" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #333333" x="329.238254" y="345.40895" transform="rotate(-0 329.238254 345.40895)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 426.3566 330.4152 
+L 426.3566 36.5832 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mb005c0ee93" x="426.3566" y="330.4152" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #333333" x="426.3566" y="345.40895" transform="rotate(-0 426.3566 345.40895)">0.6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 523.474946 330.4152 
+L 523.474946 36.5832 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mb005c0ee93" x="523.474946" y="330.4152" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #333333" x="523.474946" y="345.40895" transform="rotate(-0 523.474946 345.40895)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 620.593292 330.4152 
+L 620.593292 36.5832 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mb005c0ee93" x="620.593292" y="330.4152" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #333333" x="620.593292" y="345.40895" transform="rotate(-0 620.593292 345.40895)">1.0</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 11px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #333333" x="380.521563" y="360.688012" transform="rotate(-0 380.521563 360.688012)">长期平均贡献值</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <path d="M 135.001563 306.156343 
+L 626.041563 306.156343 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <defs>
+       <path id="m1dec33cbd8" d="M 0 0 
+L -3.5 0 
+" style="stroke: #333333; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m1dec33cbd8" x="135.001563" y="306.156343" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #333333" x="128.001563" y="310.153218" transform="rotate(-0 128.001563 310.153218)">乌鲁木齐市—商贸</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_15">
+      <path d="M 135.001563 278.8992 
+L 626.041563 278.8992 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m1dec33cbd8" x="135.001563" y="278.8992" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #333333" x="128.001563" y="282.896075" transform="rotate(-0 128.001563 282.896075)">博尔塔拉蒙古自治州—政策</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17">
+      <path d="M 135.001563 251.642057 
+L 626.041563 251.642057 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m1dec33cbd8" x="135.001563" y="251.642057" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #333333" x="128.001563" y="255.638932" transform="rotate(-0 128.001563 255.638932)">喀什地区—资源</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_19">
+      <path d="M 135.001563 224.384914 
+L 626.041563 224.384914 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m1dec33cbd8" x="135.001563" y="224.384914" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #333333" x="128.001563" y="228.381789" transform="rotate(-0 128.001563 228.381789)">伊犁哈萨克自治州—政策</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_21">
+      <path d="M 135.001563 197.127771 
+L 626.041563 197.127771 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m1dec33cbd8" x="135.001563" y="197.127771" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #333333" x="128.001563" y="201.124646" transform="rotate(-0 128.001563 201.124646)">喀什地区—政策</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_23">
+      <path d="M 135.001563 169.870629 
+L 626.041563 169.870629 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m1dec33cbd8" x="135.001563" y="169.870629" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #333333" x="128.001563" y="173.867504" transform="rotate(-0 128.001563 173.867504)">乌鲁木齐市—加工</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_25">
+      <path d="M 135.001563 142.613486 
+L 626.041563 142.613486 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m1dec33cbd8" x="135.001563" y="142.613486" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #333333" x="128.001563" y="146.610361" transform="rotate(-0 128.001563 146.610361)">乌鲁木齐市—交通</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_27">
+      <path d="M 135.001563 115.356343 
+L 626.041563 115.356343 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m1dec33cbd8" x="135.001563" y="115.356343" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #333333" x="128.001563" y="119.353218" transform="rotate(-0 128.001563 119.353218)">伊犁哈萨克自治州—交通</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_29">
+      <path d="M 135.001563 88.0992 
+L 626.041563 88.0992 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m1dec33cbd8" x="135.001563" y="88.0992" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #333333" x="128.001563" y="92.096075" transform="rotate(-0 128.001563 92.096075)">伊犁哈萨克自治州—资源</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_31">
+      <path d="M 135.001563 60.842057 
+L 626.041563 60.842057 
+" clip-path="url(#pc63a9eed88)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.3; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m1dec33cbd8" x="135.001563" y="60.842057" style="fill: #333333; stroke: #333333; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #333333" x="128.001563" y="64.838932" transform="rotate(-0 128.001563 64.838932)">伊犁哈萨克自治州—门户</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_13">
+    <path d="M 135.001563 330.4152 
+L 135.001563 36.5832 
+" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 135.001563 330.4152 
+L 626.041563 330.4152 
+" style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="329.266961" y="308.634858" transform="rotate(-0 329.266961 308.634858)">0.39</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="333.606728" y="281.377716" transform="rotate(-0 333.606728 281.377716)">0.40</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="348.968497" y="254.120573" transform="rotate(-0 348.968497 254.120573)">0.43</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="356.682" y="226.86343" transform="rotate(-0 356.682 226.86343)">0.45</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="375.821834" y="199.606287" transform="rotate(-0 375.821834 199.606287)">0.49</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="398.969485" y="172.349144" transform="rotate(-0 398.969485 172.349144)">0.53</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="461.774413" y="145.092001" transform="rotate(-0 461.774413 145.092001)">0.66</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="471.194516" y="117.834858" transform="rotate(-0 471.194516 117.834858)">0.68</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="505.163099" y="90.577716" transform="rotate(-0 505.163099 90.577716)">0.75</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="607.335277" y="63.320573" transform="rotate(-0 607.335277 63.320573)">0.96</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #333333" x="135.001563" y="18.39125" transform="rotate(-0 135.001563 18.39125)">十个最稳定开放贡献来源集中于门户、资源与加工维度</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #666666" x="135.001563" y="27.723435" transform="rotate(-0 135.001563 27.723435)">地区—维度组合的长期平均贡献 Top10</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc63a9eed88">
+   <rect x="135.001563" y="36.5832" width="491.04" height="293.832"/>
+  </clipPath>
+ </defs>
+</svg>
